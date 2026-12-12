@@ -4,6 +4,22 @@
 
 ## Installation
 
+To install the released package with its Bioconductor dependencies, run
+
+```r
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install("simcyto", site_repository = "https://satvilab.r-universe.dev")
+packageVersion("simcyto")
+```
+
+For a reproducible first run, set a seed before creating the scenario.
+The example below returns expression data in `flowFrameList` and the
+corresponding cell labels in `labelsList`. Keep each frame paired with the
+same list index and apply any cell filtering to both. Save the scenario,
+seed and package version with the simulation.
+
+### Development version
+
 You can install the development version of `simcyto` from GitHub with:
 
 ```r
@@ -76,6 +92,7 @@ The phenotype simulation machinery in `simcyto` derives from the simulation comp
 
 ```r
 library(simcyto)
+set.seed(42)
 
 # 1. Build a scenario (e.g. 2-marker / 4-cluster)
 sc <- simCytScenarioBivariate()
