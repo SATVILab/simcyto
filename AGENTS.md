@@ -113,3 +113,7 @@ Do not edit generated `.Rd` files manually.
 `.github/copilot-instructions.md` file exists only so GitHub Copilot is directed
 to this file. If the two ever appear to disagree, follow `AGENTS.md` and update
 the Copilot file so that it simply points here.
+
+## Coding and review
+
+For coding and code review, read `.agents/skills/ponytail/SKILL.md` and use full mode by default. Use ultra only when explicitly requested. Repository-specific requirements for correctness, reproducibility, security and validation take precedence.
